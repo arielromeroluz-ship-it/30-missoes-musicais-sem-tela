@@ -82,7 +82,7 @@ export default function App() {
           simplesmente descansa.
         </p>
         <img
-          src="/mockup.webp"
+          src={`${import.meta.env.BASE_URL}mockup.webp`}
           alt="Folhas das missões musicais impressas ao lado de objetos de casa"
           width={608}
           height={900}
